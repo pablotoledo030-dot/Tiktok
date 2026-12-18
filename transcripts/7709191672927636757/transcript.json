@@ -1,0 +1,73 @@
+{
+  "language": "es",
+  "language_probability": 1,
+  "duration": 69.8238125,
+  "text": "Nos pensamos tanto de confirmar transferencias que terminamos creando nuestro propio sistema de notificación. Cuando nos estábamos en el punto y un cliente pagada por transferencia tenían que llamar a preguntarnos y la plata llegó. Obviamente buscamos alternativas pero cobran comisiones y pues no, gracias, no vamos a pagar comisiones por recibir transferencias. Así que decidimos jugar a barri programadora y con cloud empezamos a construir una solución. Configuramos un filtrón de email para identificar los corredos que nos envía el banco y reenviarlos automáticamente al corredo del negocio. Pero queríamos que sonara como las plataformas del cloud. Le pedimos a cloud que nos ayudará a crear una app que le llenan voz alta el valor de cada transferencia. Eso se resolvió con un script de Google que identifica las transferencias y anunciamos. Retiriste 500 pesos. Pero queríamos un sistema tolerante a fallos y agregamos un tercer condicion. Ponectamos la app y decalmigot para que nos enviara un WhatsApp con el monto y la hora la que llegó. Y así pasamos de recibir llamadas, revisar fotos y cuadrar toma anualmente a tener este sistema notificándonos cada transferencia y sin pagar comisiones. Y si quieren en otro video les mostramos como logramos que nos sumen todas las transferencias para cuadrar caja y como pueden crear su propio sistema de notificación sonoro.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.24,
+      "text": "Nos pensamos tanto de confirmar transferencias que terminamos creando nuestro propio sistema de notificación."
+    },
+    {
+      "start": 5.24,
+      "end": 11.08,
+      "text": "Cuando nos estábamos en el punto y un cliente pagada por transferencia tenían que llamar a preguntarnos y la plata llegó."
+    },
+    {
+      "start": 11.08,
+      "end": 17.88,
+      "text": "Obviamente buscamos alternativas pero cobran comisiones y pues no, gracias, no vamos a pagar comisiones por recibir transferencias."
+    },
+    {
+      "start": 17.88,
+      "end": 22.68,
+      "text": "Así que decidimos jugar a barri programadora y con cloud empezamos a construir una solución."
+    },
+    {
+      "start": 22.68,
+      "end": 29.48,
+      "text": "Configuramos un filtrón de email para identificar los corredos que nos envía el banco y reenviarlos automáticamente al corredo del negocio."
+    },
+    {
+      "start": 29.48,
+      "end": 32.16,
+      "text": "Pero queríamos que sonara como las plataformas del cloud."
+    },
+    {
+      "start": 32.16,
+      "end": 37.6,
+      "text": "Le pedimos a cloud que nos ayudará a crear una app que le llenan voz alta el valor de cada transferencia."
+    },
+    {
+      "start": 37.6,
+      "end": 41.92,
+      "text": "Eso se resolvió con un script de Google que identifica las transferencias y anunciamos."
+    },
+    {
+      "start": 41.92,
+      "end": 43.56,
+      "text": "Retiriste 500 pesos."
+    },
+    {
+      "start": 43.56,
+      "end": 47.44,
+      "text": "Pero queríamos un sistema tolerante a fallos y agregamos un tercer condicion."
+    },
+    {
+      "start": 47.44,
+      "end": 52.92,
+      "text": "Ponectamos la app y decalmigot para que nos enviara un WhatsApp con el monto y la hora la que llegó."
+    },
+    {
+      "start": 52.92,
+      "end": 61.24,
+      "text": "Y así pasamos de recibir llamadas, revisar fotos y cuadrar toma anualmente a tener este sistema notificándonos cada transferencia y sin pagar comisiones."
+    },
+    {
+      "start": 61.24,
+      "end": 69.4,
+      "text": "Y si quieren en otro video les mostramos como logramos que nos sumen todas las transferencias para cuadrar caja y como pueden crear su propio sistema de notificación sonoro."
+    }
+  ]
+}
