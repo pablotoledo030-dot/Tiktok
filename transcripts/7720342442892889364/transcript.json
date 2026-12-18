@@ -1,0 +1,33 @@
+{
+  "language": "es",
+  "language_probability": 1,
+  "duration": 67.0635625,
+  "text": "hoy esta es la mejor noticia de 26 la mejor Hermes agent ahora en el selo ya está lista la obligación te van a upstart buscar el mese agent que diga no research la escargan gladiendo oficial estaba que me lea la cara ahí está yo he de instalar mi vps pero ustedes pueden encontrar ahí tengo la vps pero pueden instalar más instancias pueden dejar clonar la instancia que ustedes ya tienen yo ya me traje todo una maravilla joya",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 15.75,
+      "text": "hoy esta es la mejor noticia de 26 la mejor Hermes agent ahora en el selo ya está lista la"
+    },
+    {
+      "start": 15.75,
+      "end": 33.26,
+      "text": "obligación te van a upstart buscar el mese agent que diga no research la escargan"
+    },
+    {
+      "start": 33.26,
+      "end": 49.58,
+      "text": "gladiendo oficial estaba que me lea la cara ahí está yo he de instalar mi vps pero ustedes pueden"
+    },
+    {
+      "start": 49.58,
+      "end": 56.78,
+      "text": "encontrar ahí tengo la vps pero pueden instalar más instancias pueden dejar clonar la instancia que"
+    },
+    {
+      "start": 56.78,
+      "end": 65.94,
+      "text": "ustedes ya tienen yo ya me traje todo una maravilla joya"
+    }
+  ]
+}
