@@ -1,0 +1,123 @@
+{
+  "language": "es",
+  "language_probability": 1,
+  "duration": 95.6444375,
+  "text": "Hace unos días te conté de ClothDuet, lo he estado probando y la realidad es que me parece muy bueno. Hoy te voy a enseñar la manera correcta de hacer un onboarding y configurar tu agente de inteligencia artificial. Platicamos que la ventaja de Duet era que justamente te conocía. Sin embargo, conocerte no es lo mismo que saber cuál es su trabajo. Duet prácticamente llega con tu memoria, con tus skills, pero nadie le ha dicho qué es lo que se espera de él. ¿Cuál es su rol en específico? Piense a lo como un empleado nuevo. Podríamos darle el manual de una empresa a un empleado nuevo, decirle que se lo lea todo. Y aún así su primer día no va a saber qué hacer, qué es urgente, qué avizar, qué es importante. Tenemos que darle el correcto onboarding a este gente. Para eso, el día de hoy te voy a compartir un skill que yo utilizo en Cloth que se llama Agent on Board. Le platicas prácticamente que agente usas, ya sea Grobbot, News, Instict, o Duet y te entrevista. Te da máximo cinco preguntas. Con estas respuestas la skill barmar dos cosas. Número uno, el organigrama de qué es lo que le va a tocar a la gente y qué es lo que te quedas tú. Y la segunda y más importante, su documento de onboarding. Un documento que explique cuál es su rol, cuál es su responsabilidad de qué te tiene que avisar y cómo debe avisarte, qué es urgente y qué no. Ojo, este es un gran punto de partida para el tema de los agentes. Conforme va pasando el tiempo, esto se tiene que seguir ajustando. Tienes a lo como una persona de tu equipo. Entonces, listo, te la comparto, te la dejo en los comentarios para que puedas descargarla, instalarla, hacerla entrevista y así entregarle a la gente que tú utilices su onboarding correcto.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.72,
+      "text": "Hace unos días te conté de ClothDuet, lo he estado probando y la realidad es que me parece muy bueno."
+    },
+    {
+      "start": 5.72,
+      "end": 11.36,
+      "text": "Hoy te voy a enseñar la manera correcta de hacer un onboarding y configurar tu agente de inteligencia artificial."
+    },
+    {
+      "start": 11.36,
+      "end": 14.48,
+      "text": "Platicamos que la ventaja de Duet era que justamente te conocía."
+    },
+    {
+      "start": 14.48,
+      "end": 18.56,
+      "text": "Sin embargo, conocerte no es lo mismo que saber cuál es su trabajo."
+    },
+    {
+      "start": 18.56,
+      "end": 24.24,
+      "text": "Duet prácticamente llega con tu memoria, con tus skills, pero nadie le ha dicho qué es lo que se espera de él."
+    },
+    {
+      "start": 24.24,
+      "end": 25.72,
+      "text": "¿Cuál es su rol en específico?"
+    },
+    {
+      "start": 25.8,
+      "end": 30.56,
+      "text": "Piense a lo como un empleado nuevo. Podríamos darle el manual de una empresa a un empleado nuevo,"
+    },
+    {
+      "start": 30.56,
+      "end": 32.04,
+      "text": "decirle que se lo lea todo."
+    },
+    {
+      "start": 32.04,
+      "end": 37.12,
+      "text": "Y aún así su primer día no va a saber qué hacer, qué es urgente, qué avizar, qué es importante."
+    },
+    {
+      "start": 37.12,
+      "end": 40.0,
+      "text": "Tenemos que darle el correcto onboarding a este gente."
+    },
+    {
+      "start": 40.0,
+      "end": 45.96,
+      "text": "Para eso, el día de hoy te voy a compartir un skill que yo utilizo en Cloth que se llama Agent on Board."
+    },
+    {
+      "start": 45.96,
+      "end": 53.16,
+      "text": "Le platicas prácticamente que agente usas, ya sea Grobbot, News, Instict, o Duet y te entrevista."
+    },
+    {
+      "start": 53.16,
+      "end": 55.0,
+      "text": "Te da máximo cinco preguntas."
+    },
+    {
+      "start": 55.08,
+      "end": 57.8,
+      "text": "Con estas respuestas la skill barmar dos cosas."
+    },
+    {
+      "start": 57.8,
+      "end": 63.12,
+      "text": "Número uno, el organigrama de qué es lo que le va a tocar a la gente y qué es lo que te quedas tú."
+    },
+    {
+      "start": 63.12,
+      "end": 66.0,
+      "text": "Y la segunda y más importante, su documento de onboarding."
+    },
+    {
+      "start": 66.0,
+      "end": 71.64,
+      "text": "Un documento que explique cuál es su rol, cuál es su responsabilidad de qué te tiene que avisar"
+    },
+    {
+      "start": 71.64,
+      "end": 74.48,
+      "text": "y cómo debe avisarte, qué es urgente y qué no."
+    },
+    {
+      "start": 74.48,
+      "end": 78.08,
+      "text": "Ojo, este es un gran punto de partida para el tema de los agentes."
+    },
+    {
+      "start": 78.08,
+      "end": 81.72,
+      "text": "Conforme va pasando el tiempo, esto se tiene que seguir ajustando."
+    },
+    {
+      "start": 81.72,
+      "end": 83.52,
+      "text": "Tienes a lo como una persona de tu equipo."
+    },
+    {
+      "start": 83.52,
+      "end": 88.12,
+      "text": "Entonces, listo, te la comparto, te la dejo en los comentarios para que puedas descargarla,"
+    },
+    {
+      "start": 88.12,
+      "end": 94.44,
+      "text": "instalarla, hacerla entrevista y así entregarle a la gente que tú utilices su onboarding correcto."
+    }
+  ]
+}
