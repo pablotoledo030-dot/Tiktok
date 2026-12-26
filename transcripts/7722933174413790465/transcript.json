@@ -1,0 +1,128 @@
+{
+  "language": "es",
+  "language_probability": 1,
+  "duration": 63.1365,
+  "text": "de hoy 10.000 horas de clod en un minuto. Ahí es el timer. Primero, tienes que entender tres archivos principales. Clod MD, Skill MD, y Agent MD. Que es un MD, es un markdown y simplemente es el formato de un archivo. Cuando le estoy enseñando a las personas como usar mejor sus clof, esto no lo tienen nada claro. Clod MD es el cerebro global. Es el pront que se inyecta en cada una de las no las tareas que vayas a hacer. Ay, me quedan traídas segundos. Eso significa que le vas a dar ahí generes los dignamientos de tu marca y todos los cis y nos. Luego, Agent MD. Este archivo son los agentes, son los que van a ejecutar trabajo con tareas específicas. Y van a regresar contigo con un resultado. Y Skill MD es una receta que se repite una y otra vez. Una gente puede ser una gente editor que estructura el video de cierta forma. Una skill es la habilidad de hacerlo con tu manual de maga. Estos fueron 10 mil horas en un minuto.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.32,
+      "text": "de hoy 10.000 horas de clod en un minuto."
+    },
+    {
+      "start": 3.12,
+      "end": 3.92,
+      "text": "Ahí es el timer."
+    },
+    {
+      "start": 4.44,
+      "end": 7.2,
+      "text": "Primero, tienes que entender tres archivos principales."
+    },
+    {
+      "start": 7.52,
+      "end": 8.28,
+      "text": "Clod MD,"
+    },
+    {
+      "start": 8.6,
+      "end": 9.44,
+      "text": "Skill MD,"
+    },
+    {
+      "start": 9.64,
+      "end": 10.76,
+      "text": "y Agent MD."
+    },
+    {
+      "start": 11.24,
+      "end": 12.96,
+      "text": "Que es un MD, es un markdown"
+    },
+    {
+      "start": 13.0,
+      "end": 15.04,
+      "text": "y simplemente es el formato de un archivo."
+    },
+    {
+      "start": 15.08,
+      "end": 18.08,
+      "text": "Cuando le estoy enseñando a las personas como usar mejor sus clof,"
+    },
+    {
+      "start": 18.6,
+      "end": 20.04,
+      "text": "esto no lo tienen nada claro."
+    },
+    {
+      "start": 20.28,
+      "end": 22.56,
+      "text": "Clod MD es el cerebro global."
+    },
+    {
+      "start": 22.72,
+      "end": 26.92,
+      "text": "Es el pront que se inyecta en cada una de las no las tareas que vayas a hacer."
+    },
+    {
+      "start": 27.32,
+      "end": 28.84,
+      "text": "Ay, me quedan traídas segundos."
+    },
+    {
+      "start": 29.2,
+      "end": 32.28,
+      "text": "Eso significa que le vas a dar ahí generes"
+    },
+    {
+      "start": 32.88,
+      "end": 36.16,
+      "text": "los dignamientos de tu marca y todos los cis y nos."
+    },
+    {
+      "start": 36.8,
+      "end": 38.12,
+      "text": "Luego, Agent MD."
+    },
+    {
+      "start": 38.36,
+      "end": 40.28,
+      "text": "Este archivo son los agentes,"
+    },
+    {
+      "start": 40.32,
+      "end": 43.4,
+      "text": "son los que van a ejecutar trabajo con tareas específicas."
+    },
+    {
+      "start": 43.64,
+      "end": 45.88,
+      "text": "Y van a regresar contigo con un resultado."
+    },
+    {
+      "start": 46.96,
+      "end": 51.08,
+      "text": "Y Skill MD es una receta que se repite una y otra vez."
+    },
+    {
+      "start": 51.44,
+      "end": 53.44,
+      "text": "Una gente puede ser una gente editor"
+    },
+    {
+      "start": 53.8,
+      "end": 55.68,
+      "text": "que estructura el video de cierta forma."
+    },
+    {
+      "start": 56.28,
+      "end": 59.88,
+      "text": "Una skill es la habilidad de hacerlo con tu manual de maga."
+    },
+    {
+      "start": 60.64,
+      "end": 62.44,
+      "text": "Estos fueron 10 mil horas en un minuto."
+    }
+  ]
+}
