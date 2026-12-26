@@ -1,0 +1,53 @@
+{
+  "language": "es",
+  "language_probability": 1,
+  "duration": 35.4583125,
+  "text": "El caso número 32 es de André Carpati, que es uno de los cofundadores de OpenAIL ampesada detrás de Charge-UPiti. Y dice que estaba aburrido de las recomendaciones de YouTube, así que le pido a Cloud que revisara 43 millones de comentarios de un foro de programadores de los últimos 20 años y que sacará los videos que la gente recomienda muchas veces. Dice que quedaron 6454 videos y que con eso armó su propio YouTube en unas dos horas. Y lo que él dice es que solo le habla a Cloud y Cloud le hace todo, así que según él en vez de dejarse guiar por un algoritmo que está tratando de recomendar muchas cosas, él ya tiene sus propias recomendaciones directamente en su propia página.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "El caso número 32 es de André Carpati, que es uno de los cofundadores de OpenAIL"
+    },
+    {
+      "start": 4.5,
+      "end": 6.06,
+      "text": "ampesada detrás de Charge-UPiti."
+    },
+    {
+      "start": 6.06,
+      "end": 10.26,
+      "text": "Y dice que estaba aburrido de las recomendaciones de YouTube, así que le pido a Cloud que revisara"
+    },
+    {
+      "start": 10.26,
+      "end": 15.3,
+      "text": "43 millones de comentarios de un foro de programadores de los últimos 20 años y que sacará"
+    },
+    {
+      "start": 15.3,
+      "end": 17.62,
+      "text": "los videos que la gente recomienda muchas veces."
+    },
+    {
+      "start": 17.62,
+      "end": 23.58,
+      "text": "Dice que quedaron 6454 videos y que con eso armó su propio YouTube en unas dos horas."
+    },
+    {
+      "start": 23.58,
+      "end": 27.54,
+      "text": "Y lo que él dice es que solo le habla a Cloud y Cloud le hace todo, así que según él"
+    },
+    {
+      "start": 27.54,
+      "end": 31.82,
+      "text": "en vez de dejarse guiar por un algoritmo que está tratando de recomendar muchas cosas,"
+    },
+    {
+      "start": 31.82,
+      "end": 35.22,
+      "text": "él ya tiene sus propias recomendaciones directamente en su propia página."
+    }
+  ]
+}
