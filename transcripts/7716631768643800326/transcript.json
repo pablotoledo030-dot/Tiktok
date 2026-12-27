@@ -1,0 +1,33 @@
+{
+  "language": "es",
+  "language_probability": 1,
+  "duration": 36.6193125,
+  "text": "Y en caso de número 33 es el de Shalom de Nigeria que aprendió a programar por allá en 2018 en una pasantidad donde supuestamente se le llevó a la luz y el internet todo el tiempo. Y el 30 de septiembre empezó a ser con Cloud Code un juego para el navegador sobrevivir en lagos que es la ciudad más grande de Nigeria, algo parecido como a los Sims, donde un alquila apartamento, consigue trabajo, se monta en buses, vota por gobernador, lo publicó al otro día y supuestamente en pocos días pasó el millón de jugadores, consiguieron 500 mil dólares de inversión en dos semanas, y según la página del juego hoy tienen más de 11 millones de jugadores. Y el 4 de diciembre entró picle mandó un regalito que fue un año de Cloud Ultra, nada mal.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.64,
+      "text": "Y en caso de número 33 es el de Shalom de Nigeria que aprendió a programar por allá en 2018 en una pasantidad donde supuestamente se le llevó a la luz y el internet todo el tiempo."
+    },
+    {
+      "start": 8.64,
+      "end": 18.06,
+      "text": "Y el 30 de septiembre empezó a ser con Cloud Code un juego para el navegador sobrevivir en lagos que es la ciudad más grande de Nigeria, algo parecido como a los Sims, donde un alquila apartamento,"
+    },
+    {
+      "start": 18.06,
+      "end": 25.6,
+      "text": "consigue trabajo, se monta en buses, vota por gobernador, lo publicó al otro día y supuestamente en pocos días pasó el millón de jugadores,"
+    },
+    {
+      "start": 25.6,
+      "end": 32.04,
+      "text": "consiguieron 500 mil dólares de inversión en dos semanas, y según la página del juego hoy tienen más de 11 millones de jugadores."
+    },
+    {
+      "start": 32.04,
+      "end": 36.52,
+      "text": "Y el 4 de diciembre entró picle mandó un regalito que fue un año de Cloud Ultra, nada mal."
+    }
+  ]
+}
